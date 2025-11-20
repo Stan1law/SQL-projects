@@ -1,0 +1,16 @@
+CREATE TABLE Students (
+    StudentID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Age INT
+);
+
+INSERT INTO Students (StudentID, Name, Age)
+VALUES (1, 'Stanley', 19);
+
+SELECT * FROM Students;
+
+SELECT * FROM Students WHERE Age > 18;
+
+UPDATE Students SET Age = 20 WHERE StudentID = 1;
+
+DELETE FROM Students WHERE StudentID = 1;
